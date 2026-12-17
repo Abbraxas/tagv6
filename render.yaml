@@ -1,0 +1,11 @@
+services:
+  - type: web            # free plan sleeps without web traffic: ping the URL every 5 minutes, or use type: worker
+    name: axiom-tagger
+    runtime: docker
+    plan: free
+    envVars:
+      - {key: BOT_TOKEN, sync: false}
+      - {key: OWNER_ID, sync: false}
+      - {key: MONGODB_URI, sync: false}
+      - {key: SUPPORT_GROUP, sync: false}
+      - {key: SUPPORT_CHANNEL, sync: false}

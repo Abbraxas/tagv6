@@ -1,0 +1,47 @@
+{
+  "name": "Axiom Tagger",
+  "description": "Telegram user tagger with rich messages and premium emoji",
+  "env": {
+    "BOT_TOKEN": {
+      "description": "Bot token from @BotFather"
+    },
+    "OWNER_ID": {
+      "description": "Your numeric Telegram ID"
+    },
+    "SUPPORT_GROUP": {
+      "description": "Support group link or @username",
+      "required": false
+    },
+    "SUPPORT_CHANNEL": {
+      "description": "Support channel link or @username",
+      "required": false
+    },
+    "MONGODB_URI": {
+      "description": "MongoDB URL. Needed on Heroku, because its disk is wiped on restart",
+      "required": false
+    },
+    "BOT_NAME": {
+      "description": "Name shown in messages",
+      "value": "Axiom Tagger",
+      "required": false
+    },
+    "API_ID": {
+      "description": "From my.telegram.org. Lets the bot read ALL group members",
+      "required": false
+    },
+    "API_HASH": {
+      "description": "From my.telegram.org",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "formation": {
+    "worker": {
+      "quantity": 1
+    }
+  }
+}
